@@ -1,10 +1,6 @@
-const fs = require('node:fs');
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const text = `The ceramic cup has gone cool on the table.
+const entry = "After the last bed is watered, the gardener coils the hose in slow loops. Each row has taken its turn—the beans, the peppers, the small herbs by the gate—and none was hurried for being small. The nozzle clicks shut. Wet soil darkens around the stems; a few drops fall from the leaves. He wipes mud from his hands; the tools are returned, the path left clear. The gate latch settles. The hose hangs in its loop, and for a while there is nothing else to tend.";
 
-Someone set it there while I was thinking of other things: on the blue coaster, handle turned toward my hand, spoon laid down where it would not clink. The tea is lukewarm now, dark at the rim, a little bitter. Under the cup, a faint ring marks where it waited.
-
-I drink it slowly anyway. Then I rinse the cup, dry it with the soft cloth, and set it back on the coaster with the handle turned toward the empty chair.`;
-
-fs.mkdirSync('/output', { recursive: true });
-fs.writeFileSync('/output/entry.txt', text, 'utf8');
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", entry, "utf8");

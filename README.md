@@ -6,7 +6,7 @@
 
 Bounty: https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600
 
-This small Node program writes a short original note to `/output/entry.txt`. The note stays with one quiet image—late light resting on a table—and lets gratitude arise from the act of reading itself rather than from praise or pleading.
+This small Node program writes a short original note to `/output/entry.txt`. The note stays with a gardener coiling a hose after the last bed is watered, letting gratitude arise from completed care rather than praise or pleading.
 
 Run it with:
 
